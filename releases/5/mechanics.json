@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "mechanics": {
+    "fragile": {
+      "label": "Fragile dirt",
+      "onLeave": [
+        {
+          "action": "changeTile",
+          "tile": "#"
+        }
+      ],
+      "asset": "mechanic_fragile.png"
+    },
+    "key": {
+      "label": "Key",
+      "onEnter": [
+        {
+          "action": "setFlag",
+          "flag": "gold"
+        },
+        {
+          "action": "changeTile",
+          "tile": "."
+        }
+      ],
+      "asset": "mechanic_key.png"
+    },
+    "door": {
+      "label": "Door",
+      "requiresFlag": "gold",
+      "asset": "mechanic_door.png"
+    },
+    "portal": {
+      "label": "Portal",
+      "onEnter": [
+        {
+          "action": "teleport"
+        }
+      ],
+      "asset": "mechanic_portal.png"
+    },
+    "bonusRight": {
+      "label": "Extra right tile",
+      "onceEnter": true,
+      "onEnter": [
+        {
+          "action": "addMovementTile",
+          "column": 0,
+          "direction": "R"
+        },
+        {
+          "action": "changeTile",
+          "tile": "."
+        }
+      ],
+      "asset": "mechanic_bonus.png"
+    },
+    "ice": {
+      "label": "Slide",
+      "onEnter": [
+        {
+          "action": "slide"
+        }
+      ],
+      "asset": "mechanic_ice.png"
+    },
+    "switch": {
+      "label": "Switch",
+      "onEnter": [
+        {
+          "action": "setFlag",
+          "flag": "gold"
+        }
+      ],
+      "asset": "mechanic_switch.png"
+    },
+    "resetSwitch": {
+      "label": "Reset",
+      "onEnter": [
+        {
+          "action": "clearFlag",
+          "flag": "gold"
+        }
+      ],
+      "asset": "mechanic_reset.png"
+    },
+    "remoteBonusUp": {
+      "label": "Bonus up arrow",
+      "onceEnter": true,
+      "onEnter": [
+        {
+          "action": "addMovementTile",
+          "column": 0,
+          "direction": "U"
+        },
+        {
+          "action": "changeTile",
+          "tile": "."
+        }
+      ]
+    }
+  }
+}

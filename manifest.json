@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "minEngineVersion": 1,
-  "contentVersion": 4,
+  "contentVersion": 5,
   "files": [
     {
       "path": "art/board_frame.png",
@@ -99,6 +99,46 @@
       "sha256": "5fca5451e970d1540d6502def57f9588b6aa5ded5f23f611d4daee2ce0734da1"
     },
     {
+      "path": "art/mechanic_bonus.png",
+      "bytes": 102565,
+      "sha256": "e17c3db23005c1090526ff4affb789c061f090cf9d9fd599cd7412ab18b6a41c"
+    },
+    {
+      "path": "art/mechanic_door.png",
+      "bytes": 132457,
+      "sha256": "dff1facef18e7d40524d64517057f8f00ea56c13794f927326b84c808064616e"
+    },
+    {
+      "path": "art/mechanic_fragile.png",
+      "bytes": 154289,
+      "sha256": "35ab73030c7444c8b5bfb506496dbb60538178f909caee72b1d5e56f10fb2e7b"
+    },
+    {
+      "path": "art/mechanic_ice.png",
+      "bytes": 142461,
+      "sha256": "877f9d1c013d1cf434646b887edf2ec3e0e8738fdf014de58ad3b07dcd6f25cc"
+    },
+    {
+      "path": "art/mechanic_key.png",
+      "bytes": 77065,
+      "sha256": "7f3671c3518286dfeb12e4edab72d9046ff8580effd1200a46b13a3be963cdc0"
+    },
+    {
+      "path": "art/mechanic_portal.png",
+      "bytes": 146857,
+      "sha256": "0450b739409ad1025422fb804e7c7ac183627798d1f6e1f27ec1bd868f5027ff"
+    },
+    {
+      "path": "art/mechanic_reset.png",
+      "bytes": 143686,
+      "sha256": "fd63da2826ccf85deaf214030993cf5713d17ad0133fbf64007633a89e109256"
+    },
+    {
+      "path": "art/mechanic_switch.png",
+      "bytes": 142658,
+      "sha256": "d1c2c46621dab341795c2eced75e0dfb505e57f3178b551d818a2bc0dc41f57e"
+    },
+    {
       "path": "art/mole.png",
       "bytes": 124120,
       "sha256": "16089d11cde5920ac8ded102b81d227d2f051d5e58eed0509858afceb02123ad"
@@ -180,13 +220,13 @@
     },
     {
       "path": "levels.json",
-      "bytes": 48044,
-      "sha256": "9fe79668e6bf4e43f7167669d3fc23a0846239a601fb9aacb1d143f290b1b29e"
+      "bytes": 67195,
+      "sha256": "af9155b6b2592214f85945c4751aba4ec3b9668dec0d0597bcf6528fe66bdd14"
     },
     {
       "path": "mechanics.json",
-      "bytes": 1653,
-      "sha256": "cb84cb607d4b0ccaace340afa5c0c8539921563e467e5624314a60778563764e"
+      "bytes": 2051,
+      "sha256": "d2f8b2a171bad0cef1823f4171d8e8fefe14a3844319ee898b906f1e4120a102"
     },
     {
       "path": "theme.json",
