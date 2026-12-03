@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "minEngineVersion": 1,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "files": [
     {
       "path": "art/board_frame.png",
@@ -180,8 +180,8 @@
     },
     {
       "path": "levels.json",
-      "bytes": 20043,
-      "sha256": "b58df53120d64415db1f74e316a8dbf5b135b75c653b6cb83bb4ca6feeac7f7d"
+      "bytes": 21847,
+      "sha256": "07dccb760d104e619225dc1b66f2e8aeb8e950b1ca87ef8311788423acd9948b"
     },
     {
       "path": "mechanics.json",
