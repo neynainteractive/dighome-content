@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "minEngineVersion": 1,
-  "contentVersion": 5,
+  "contentVersion": 6,
   "files": [
     {
       "path": "art/board_frame.png",
@@ -104,6 +104,26 @@
       "sha256": "e17c3db23005c1090526ff4affb789c061f090cf9d9fd599cd7412ab18b6a41c"
     },
     {
+      "path": "art/mechanic_bonus_down.png",
+      "bytes": 78836,
+      "sha256": "44530027fd28622916d45daee9ab3b5613545ae0715a7057cf1905d2231b8906"
+    },
+    {
+      "path": "art/mechanic_bonus_left.png",
+      "bytes": 89733,
+      "sha256": "41897e18492c533de0ba5234c9b4121dfbf114868af8af88d816a498137df2b4"
+    },
+    {
+      "path": "art/mechanic_bonus_right.png",
+      "bytes": 85344,
+      "sha256": "b4b55f0a40c12c0293388885eddac5741764a5b06f8e95cf1c41ce71249b1786"
+    },
+    {
+      "path": "art/mechanic_bonus_up.png",
+      "bytes": 81288,
+      "sha256": "32e7064678b207b91d41ca54e4795a8af101c78a48bbf7b53c68e41b55733790"
+    },
+    {
       "path": "art/mechanic_door.png",
       "bytes": 132457,
       "sha256": "dff1facef18e7d40524d64517057f8f00ea56c13794f927326b84c808064616e"
@@ -112,6 +132,11 @@
       "path": "art/mechanic_fragile.png",
       "bytes": 154289,
       "sha256": "35ab73030c7444c8b5bfb506496dbb60538178f909caee72b1d5e56f10fb2e7b"
+    },
+    {
+      "path": "art/mechanic_fragile_v2.png",
+      "bytes": 148703,
+      "sha256": "3a0ba5c5a11b80e63e134d1bb7143067a2b4ce06f64709676da8fcfdb07d3695"
     },
     {
       "path": "art/mechanic_ice.png",
@@ -220,13 +245,13 @@
     },
     {
       "path": "levels.json",
-      "bytes": 67195,
-      "sha256": "af9155b6b2592214f85945c4751aba4ec3b9668dec0d0597bcf6528fe66bdd14"
+      "bytes": 104459,
+      "sha256": "37c97d0b6b6deebe2e848fdb1cc10b0a27d61bb8c0e5810759a5dee51549f83b"
     },
     {
       "path": "mechanics.json",
-      "bytes": 2051,
-      "sha256": "d2f8b2a171bad0cef1823f4171d8e8fefe14a3844319ee898b906f1e4120a102"
+      "bytes": 2815,
+      "sha256": "bcb424035f8195b73befbec4e2d054a1208e2096df640a1d792c743814962a3f"
     },
     {
       "path": "theme.json",
